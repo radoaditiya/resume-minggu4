@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>tugas resume 4 Rado Aditiya</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background:#010000;
+  overflow-x:hidden;
+  color:white;
+}
+
+
+
+/* tombol */
+button{
+    padding:12px 25px;
+    font-size:24px;
+    border:none;
+    border-radius:8px;
+    background:#0a0a0a;
+    color:rgb(252, 251, 251);
+    cursor:pointer;
+}
+
+/* background popup */
+.popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(13, 13, 13, 0.6);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+/* isi popup */
+.popup-content{
+    background:rgb(255, 255, 255);
+    color:black;
+    padding:10px;
+    width:550px;
+    border-radius:20px;
+    text-align:center;
+    animation:muncul 0.3s ease;
+}
+
+/* animasi */
+@keyframes muncul{
+    from{
+        transform:scale(0.7);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/* tombol close */
+.close{
+    float:right;
+    font-size:20px;
+    cursor:pointer;
+}
+/* LOADER */
+#loader{
+  position:fixed;
+  width:100%;
+  height:100vh;
+  background:#0f2027;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+}
+
+.loader-circle{
+  width:80px;
+  height:80px;
+  border:6px solid #030303;
+  border-top:6px solid #faf9f9;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+  100%{transform:rotate(360deg);}
+}
+
+/* PARTICLE BACKGROUND */
+canvas{
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:-1;
+}
+
+/* HEADER */
+header{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+header h1{
+  font-size:45px;
+}
+
+.cursor{
+  display:inline-block;
+  width:3px;
+  background:rgb(248, 246, 246);
+  animation:blink 0.8s infinite;
+}
+
+@keyframes blink{
+  50%{opacity:0;}
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px;
+  backdrop-filter:blur(10px);
+  background:rgba(6, 6, 6, 0.5);
+  text-align:center;
+  z-index:1000;
+}
+
+nav a{
+  margin:0 15px;
+  color:rgb(250, 250, 250);
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#acfa03;
+}
+
+/* SECTION */
+section{
+  padding:100px 10%;
+  opacity:0;
+  transform:translateY(80px);
+  transition:1s;
+}
+
+section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* GLASS CARD */
+.card{
+  background:rgba(10, 0, 8, 0.95);
+  backdrop-filter:blur(15px);
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 40px rgba(250, 249, 249, 0.5);
+  margin-bottom:30px;
+  transition:0.5s;
+  transform-style:preserve-3d;
+}
+
+.card:hover{
+  transform:rotateY(8deg) rotateX(5deg) scale(1.05);
+}
+
+/* CODE */
+pre{
+  background:#111;
+  padding:20px;
+  border-radius:15px;
+  overflow-x:auto;
+  color:#fafafa;
+}
+
+/* DARK MODE BUTTON */
+.toggle{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  padding:12px 18px;
+  border:none;
+  border-radius:30px;
+  background:#0c000a;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:#f9f6f6;
+}
+</style>
+</head>
+
+<body>
+
+<div id="loader">
+  <div class="loader-circle"></div>
+</div>
+
+<canvas id="particles"></canvas>
+
+<nav>
+  <a href="#Materi">Materi</a>
+  <a href="#Jenis">Jenis</a>
+  <a href="#penjelasan dan contoh">penjelasan</a>
+  <a href="#praktik1">praktik</a>
+  <a href="#Ringkasan">Ringkasan</a>
+  <a href="#Latihan">Latihan</a>
+</nav>
+
+<header>
+  <h1 id="typing"></h1><span class="cursor"></span>
+  <p>Nama: Rado Aditiya</p> 
+    <div>
+      </div>
+      <p>Nim: 251410012 </p>
+</header>
+
+<section id="Materi">
+  <div class="card">
+    <h2>polimorfisme dan abstraksi</h2>
+    <p>polimorfesme dan abstraksi adalah pilar utama Pemrograman Berorientasi Objek (OOP). Polimorfisme (banyak bentuk) memungkinkan metode bernama sama memiliki perilaku berbeda berdasarkan objeknya (overloading/overriding). Abstraksi menyembunyikan detail kompleks dan hanya menampilkan fungsi penting pengguna (menggunakan abstract class/interface). Keduanya meningkatkan fleksibilitas, reusability, dan modularitas kode.</p>
+  </div>
+</section>
+
+<section id="Jenis">
+    <div class="card">
+        <h2> Jenis-jenis polimorfisme dan abstraksi </h2>
+        <p>1. Compile-time polymorphism: Method overloading (tidak didukung Dart).</p>
+<p>2. Runtime polymorphism: Method overriding (didukung Dart).</p>
+<p>3. abstract class.</p>
+<p>4. interface.</p>
+    </div>
+</section>
+
+<section id="penjelasan dan contoh">
+  <div class="card">
+    <h2>1.pewarisan</h2>
+    <div>pewarisan memungkinkan sebuah kelas untuk mewarisi properti dan method dari kelas lain.</div>
+    <div>contoh:</div>
+    <button onclick="bukaApp('popup1')">Run Code</button>
+    <div id="popup1" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup1')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=67559af7249345d492fb2f4d8dc2c358&run=true"
+    width="100%" 
+    height="400"
+    loading="lazy">
+  </iframe>
+  </div>
+  </div>
+    <pre><code>
+  // Nama   :Rado Aditiya
+  // Nim    :251410012
+  // Kelas  :SI2A 
+  
+  
+  class Hewan {
+  String nama = "";
+
+  void makan() {
+    print("$nama sedang makan");
+  }
+}
+class Kucing extends Hewan {
+  void meong() {
+    print("$nama berkata: Meong!");
+  }
+}
+void main() {
+  Kucing kucing1 = Kucing();
+  kucing1.nama = "Kitty";
+
+  kucing1.makan(); // dari class Hewan
+  kucing1.meong(); // dari class Kucing
+}
+    </code></pre>
+</section>
+
+<section id="penjelasan dan contoh">
+  <div class="card">
+    <h2>2.polimorfisme dengan inheritance</h2>
+    <div>Artinya, method yang sama bisa memiliki perilaku berbeda tergantung objek yang memanggilnya.
+</div>
+    <div>contoh:</div>
+    <button onclick="bukaApp('popup2')">Run Code</button>
+    <div id="popup2" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup2')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=8104b50b5ca43276574eb38fd6d82ef8&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+  </div>
+</div>
+    <pre><code>
+      // Nama   :Rado Aditiya 
+      // Nim    :251410012
+      // Kelas  :SI2A 
+      
+      
+      class Kendaraan {
+  void jalan() {
+    print("Kendaraan berjalan");
+  }
+}
+
+class Mobil extends Kendaraan {
+  @override
+  void jalan() {
+    print("Mobil berjalan di jalan raya");
+  }
+}
+
+class Sepeda extends Kendaraan {
+  @override
+  void jalan() {
+    print("Sepeda berjalan di jalur sepeda");
+  }
+}
+
+void main() {
+  Kendaraan k;
+
+  k = Mobil();
+  k.jalan();
+
+  k = Sepeda();
+  k.jalan();
+}
+</code></pre>
+</section>
+
+<section id="penjelasan dan contoh">
+  <div class="card">
+<h2>3. abstract class</h2>
+<div> Abstract class adalah class yang:
+
+Tidak bisa dibuat objeknya langsung,
+Digunakan sebagai kerangka (template) untuk class lain,
+Bisa memiliki:
+method biasa (berisi)
+method abstract (tanpa isi).</div>
+<div>contoh:</div>
+    <button onclick="bukaApp('popup3')">Run Code</button>
+    <div id="popup3" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup3')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=a11415f12e4bdfc5feadfe3b40d9ac20&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+  </div>
+</div>
+<pre><code>
+  // Nama  :Rado Aditiya 
+  //Nim    :251410012
+  // Kelas :Si2A 
+  
+  
+  abstract class Hewan {
+  void suara(); // method abstract (tanpa isi)
+
+  void makan() {
+    print("Hewan sedang makan");
+  }
+}
+class Kucing extends Hewan {
+  @override
+  void suara() {
+    print("Meong");
+  }
+}
+
+class Anjing extends Hewan {
+  @override
+  void suara() {
+    print("Guk guk");
+  }
+}
+void main() {
+  // Hewan h = Hewan(); ❌ ERROR (tidak bisa dibuat objek)
+
+  Hewan h1 = Kucing();
+  Hewan h2 = Anjing();
+
+  h1.suara();
+  h2.suara();
+  h1.makan(); // method dari abstract class
+}
+</code></pre>
+</section>
+
+<section id="penjelasan dan contoh">
+  <div class="card">
+<h2>4.abstract method</h2>
+<div>Abstract method adalah:
+
+Method yang tidak memiliki isi (body),
+Hanya berisi deklarasi saja,
+Harus diimplementasikan (override) oleh class turunan,
+
+Biasanya berada di dalam abstract class.</div>
+<div>contoh:</div>
+    <button onclick="bukaApp('popup4')">Run Code</button>
+    <div id="popup4" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup4')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=92baec5a0b5ecdc8e8e390c5225fccb1&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+  </div>
+</div>
+<pre><code>
+  // Nama   :Rado Aditiya 
+  // Nim    :251410012
+  // Kelas  :SI2A
+  
+  
+  abstract class Hewan {
+  void suara(); // abstract method (tanpa isi)
+}
+class Kucing extends Hewan {
+  @override
+  void suara() {
+    print("Meong");
+  }
+}
+
+class Anjing extends Hewan {
+  @override
+  void suara() {
+    print("Guk guk");
+  }
+}
+void main() {
+  Hewan h1 = Kucing();
+  Hewan h2 = Anjing();
+
+  h1.suara();
+  h2.suara();
+}
+
+</code></pre>
+</section>
+
+<section id="praktik1">
+  <div class="card">
+    <div>praktik 1</div>
+    <h2>1.polimorfisme dengan list</h2>
+    <button onclick="bukaApp('popup5')">Run Code</button>
+    <div id="popup5" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup5')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=78a30346b49f1466be2ff0cacdadb9e6&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+<pre><code>
+    // Nama  : Rado Aditiya
+    // Nim   : 251410012
+    // Kelas : Si2A
+    
+    
+    abstract class Hewan {
+  void bersuara(); // abstract method
+}
+
+// Subclass
+class Kucing extends Hewan {
+  @override
+  void bersuara() {
+    print("Kucing: Meong");
+  }
+}
+
+class Anjing extends Hewan {
+  @override
+  void bersuara() {
+    print("Anjing: Guk guk");
+  }
+}
+
+class Burung extends Hewan {
+  @override
+  void bersuara() {
+    print("Burung: Cuit cuit");
+  }
+}
+
+void main() {
+  // Membuat list bertipe Hewan
+  List<Hewan> daftarHewan = [
+    Kucing(),
+    Anjing(),
+    Burung(),
+  ];
+
+  // Loop dan panggil method bersuara()
+  for (Hewan h in daftarHewan) {
+    h.bersuara();
+  }
+}
+    </code></pre>
+  </div>
+</section>
+
+<section id="praktik2">
+  <div class="card">
+    <div>praktik 2</div>
+    <h2>2.sistem pembayaran</h2>
+    <button onclick="bukaApp('popup6')">Run Code</button>
+    <div id="popup6" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup6')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=0bce5372d60d1fe5d301b93871ece677&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+    <pre><code>
+      // Nama  : Rado Aditiya
+      // NIm   : 251410012
+      // Kelas : Si2A
+      
+      
+      class User {
+  // Field private
+  String _username = "";
+  String _password = "";
+  String _email = "";
+
+  // Getter
+  String get username => _username;
+  String get password => _password;
+  String get email => _email;
+
+  // Setter dengan validasi
+  set username(String value) {
+    if (value.length >= 5) {
+      _username = value;
+    } else {
+      print("Username harus minimal 5 karakter");
+    }
+  }
+
+  set password(String value) {
+    if (value.length >= 8) {
+      _password = value;
+    } else {
+      print("Password harus minimal 8 karakter");
+    }
+  }
+
+  set email(String value) {
+    if (value.contains("@")) {
+      _email = value;
+    } else {
+      print("Email harus mengandung '@'");
+    }
+  }
+}
+
+void main() {
+  // Membuat objek
+  User user1 = User();
+
+  // Mengisi data menggunakan setter
+  user1.username = "aditiya";
+  user1.password = "password123";
+  user1.email = "adit@gmail.com";
+
+  // Menampilkan data menggunakan getter
+  print("Username: ${user1.username}");
+  print("Password: ${user1.password}");
+  print("Email: ${user1.email}");
+
+  // Mencoba modifikasi data yang salah
+  user1.username = "adi";
+  user1.password = "123";
+  user1.email = "aditgmail.com";
+}
+    </code></pre>
+  </div>
+</section>
+
+<section id="Ringkasan">
+  <div class="card">
+    <h2>Ringkasan</h2>
+    <ul>
+<li>Polimorfisme: Objek child dapat diperlakukan sebagai parent.</li>
+<li>Abstract class: Template dengan method abstract/concrete.</li>
+<li>Interface: Kontrak yang harus diimplementasi.</li>
+<li>multiple inheritance: mewarisi fungsi dari dua atau lebih hierarki class yang
+berbeda.</li>
+</ul>
+  </div>
+</section>
+
+<section id="Latihan">
+  <div class="card">
+    <h2>Latihan</h2>
+    <button onclick="bukaApp('popup7')">Run Code</button>
+    <div id="popup7" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup7')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=a6faebad90191006ef446617b7cdcb46&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+ <pre><code>
+      // Nama  : Rado Aditiya
+      // Nim   : 251410012
+      // Kelas : Si2A
+      
+      
+      abstract class Pekerja {
+  // Abstract method (tanpa isi)
+  void bekerja();
+
+  // Non-abstract method (punya isi)
+  void istirahat() {
+    print("Pekerja sedang istirahat");
+  }
+}
+class Programmer extends Pekerja {
+  @override
+  void bekerja() {
+    print("Programmer sedang menulis kode");
+  }
+}
+
+class Dokter extends Pekerja {
+  @override
+  void bekerja() {
+    print("Dokter sedang memeriksa pasien");
+  }
+}
+void main() {
+  List<Pekerja> daftarPekerja = [
+    Programmer(),
+    Dokter(),
+  ];
+
+  for (var p in daftarPekerja) {
+    p.bekerja();   // method abstract (di-override)
+    p.istirahat(); // method biasa dari abstract class
+  }
+}
+    </code></pre>
+    
+</section>
+
+<section id="Latihan2">
+  <div class="card">
+    <h2>Latihan</h2>
+    <button onclick="bukaApp('popup8')">Run Code</button>
+    <div id="popup8" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup8')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=a1df6788de8111457c178750a7cfc84b&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+ <pre><code>
+      // Nama  : Rado Aditiya
+      // Nim   : 251410012
+      // Kelas : Si2A
+      
+      
+      abstract class Pekerja {
+  void bekerja(); // abstract method
+}
+class Programmer implements Pekerja {
+  @override
+  void bekerja() {
+    print("Programmer sedang menulis kode");
+  }
+}
+
+class Dokter implements Pekerja {
+  @override
+  void bekerja() {
+    print("Dokter sedang memeriksa pasien");
+  }
+}
+
+class Guru implements Pekerja {
+  @override
+  void bekerja() {
+    print("Guru sedang mengajar");
+  }
+}
+void main() {
+  List<Pekerja> daftarPekerja = [
+    Programmer(),
+    Dokter(),
+    Guru(),
+  ];
+
+  for (var p in daftarPekerja) {
+    p.bekerja();
+  }
+}
+    </code></pre>
+    
+</section>
+<section id="Latihan3">
+  <div class="card">
+    <h2>Latihan</h2>
+    <button onclick="bukaApp('popup9')">Run Code</button>
+    <div id="popup9" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup9')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=af398842dbed35180cbdfbe84aeb5276&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+ <pre><code>
+      // Nama  : Rado Aditiya
+      // Nim   : 251410012
+      // Kelas : Si2A
+      
+      
+     abstract class Pekerja {
+  void bekerja();
+}
+
+// Implementasi
+class Programmer implements Pekerja {
+  @override
+  void bekerja() {
+    print("Programmer sedang menulis kode");
+  }
+}
+
+class Dokter implements Pekerja {
+  @override
+  void bekerja() {
+    print("Dokter sedang memeriksa pasien");
+  }
+}
+
+class Guru implements Pekerja {
+  @override
+  void bekerja() {
+    print("Guru sedang mengajar");
+  }
+}
+
+void main() {
+  // List bertipe Pekerja (polimorfisme)
+  List<Pekerja> daftarPekerja = [
+    Programmer(),
+    Dokter(),
+    Guru(),
+  ];
+
+  // Loop dan panggil method yang sama
+  for (Pekerja p in daftarPekerja) {
+    p.bekerja();
+  }
+}
+    </code></pre>
+    
+</section>
+<section id="Latihan4">
+  <div class="card">
+    <h2>Latihan</h2>
+    <button onclick="bukaApp('popup10')">Run Code</button>
+    <div id="popup10" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup10')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=cdf27780c5c573cea75d983091f8543c&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+ <pre><code>
+      // Nama  : Rado Aditiya
+      // Nim   : 251410012
+      // Kelas : Si2A
+      
+      
+    // Parent class
+class Komputer {
+  int ram; // dalam GB
+  String prosesor;
+
+  Komputer(this.ram, this.prosesor);
+
+  void prosesData() {
+    print("Memproses data dengan RAM ${ram}GB dan prosesor $prosesor");
+  }
+}
+
+// Interface Kamera
+class Kamera {
+  int resolusiKamera = 0; // dalam MP
+
+  void ambilFoto() {}
+}
+
+// Interface Telepon
+class Telepon {
+  String nomor = "";
+
+  void telepon(String tujuan) {}
+}
+
+// Child class
+class Tablet extends Komputer implements Kamera, Telepon {
+  // atribut tambahan
+  @override
+  int resolusiKamera;
+
+  @override
+  String nomor;
+
+  double ukuranLayar; // inci
+
+  Tablet(int ram, String prosesor, this.resolusiKamera, this.nomor, this.ukuranLayar)
+      : super(ram, prosesor);
+
+  @override
+  void ambilFoto() {
+    print("Tablet mengambil foto dengan kamera ${resolusiKamera}MP");
+  }
+
+  @override
+  void telepon(String tujuan) {
+    print("Menelpon dari $nomor ke $tujuan");
+  }
+
+  void infoTablet() {
+    print("=== Info Tablet ===");
+    print("RAM: ${ram}GB");
+    print("Prosesor: $prosesor");
+    print("Kamera: ${resolusiKamera}MP");
+    print("Nomor: $nomor");
+    print("Ukuran Layar: ${ukuranLayar} inci");
+  }
+}
+void main() {
+  Tablet tablet = Tablet(8, "Snapdragon", 48, "08123456789", 10.5);
+
+  tablet.infoTablet();
+  tablet.prosesData();
+  tablet.ambilFoto();
+  tablet.telepon("08987654321");
+}
+    </code></pre>
+    
+</section>
+
+<section id="Latihan5">
+  <div class="card">
+    <h2>Latihan</h2>
+    <button onclick="bukaApp('popup11')">Run Code</button>
+    <div id="popup11" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="tutupApp('popup11')">✖</span>
+
+    <iframe src="https://dartpad.dev/embed-inline.html?id=6776f932d94742152601c47550a3f536&run=true"
+    width="100%"
+     height="400"
+     loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+ <pre><code>
+      // Nama  : Rado Aditiya
+      // Nim   : 251410012
+      // Kelas : Si2A
+      
+      
+      import 'dart:math';
+
+class MathUtils {
+  static int factorial(int n) {
+    if (n < 0) throw Exception("Tidak boleh negatif");
+    int hasil = 1;
+    for (int i = 2; i <= n; i++) {
+      hasil *= i;
+    }
+    return hasil;
+  }
+
+  static bool isPrime(int n) {
+    if (n <= 1) return false;
+    for (int i = 2; i <= sqrt(n).toInt(); i++) {
+      if (n % i == 0) return false;
+    }
+    return true;
+  }
+
+  static double roundTo(double value, int decimals) {
+    double factor = pow(10, decimals).toDouble();
+    return (value * factor).round() / factor;
+  }
+
+  static int randomInt(int min, int max) {
+    final rand = Random();
+    return min + rand.nextInt(max - min + 1);
+  }
+
+  static double randomDouble(double min, double max) {
+    final rand = Random();
+    return min + rand.nextDouble() * (max - min);
+  }
+
+  static double mean(List<num> data) {
+    num total = data.reduce((a, b) => a + b);
+    return total / data.length;
+  }
+
+  static double median(List<num> data) {
+    List<num> sorted = List.from(data)..sort();
+    int n = sorted.length;
+
+    if (n % 2 == 1) {
+      return sorted[n ~/ 2].toDouble();
+    } else {
+      return ((sorted[n ~/ 2 - 1] + sorted[n ~/ 2]) / 2).toDouble();
+    }
+  }
+}
+
+void main() {
+  // The 'dart:io' library is not supported in web environments like DartPad.
+  // The original interactive menu logic has been replaced with direct function calls
+  // to demonstrate the 'MathUtils' class functionality.
+
+  print("=== DEMO MATH UTILS ===");
+
+  // 1. Faktorial
+  int numFactorial = 5;
+  print("Faktorial dari $numFactorial: ${MathUtils.factorial(numFactorial)}");
+
+  // 2. Cek Bilangan Prima
+  int numPrime1 = 7;
+  int numPrime2 = 10;
+  print("$numPrime1 adalah prima: ${MathUtils.isPrime(numPrime1)}");
+  print("$numPrime2 adalah prima: ${MathUtils.isPrime(numPrime2)}");
+
+  // 3. Pembulatan Desimal
+  double valueToRound = 3.14159265;
+  int decimals = 2;
+  print(
+      "Pembulatan $valueToRound ke $decimals desimal: ${MathUtils.roundTo(valueToRound, decimals)}");
+
+  // 4. Random Integer
+  int minInt = 1;
+  int maxInt = 10;
+  print("Random Integer antara $minInt dan $maxInt: ${MathUtils.randomInt(minInt, maxInt)}");
+
+  // 5. Random Double
+  double minDouble = 0.0;
+  double maxDouble = 1.0;
+  print("Random Double antara $minDouble dan $maxDouble: ${MathUtils.randomDouble(minDouble, maxDouble)}");
+
+  // 6. Rata-rata
+  List<num> dataMean = [10, 20, 30, 40, 50];
+  print("Rata-rata dari $dataMean: ${MathUtils.mean(dataMean)}");
+
+  // 7. Median
+  List<num> dataMedianOdd = [1, 5, 2, 8, 3];
+  List<num> dataMedianEven = [1, 5, 2, 8, 3, 7];
+  print("Median dari $dataMedianOdd: ${MathUtils.median(dataMedianOdd)}");
+  print("Median dari $dataMedianEven: ${MathUtils.median(dataMedianEven)}");
+}
+    </code></pre>
+    
+</section>
+
+<footer>
+  &copy; 2026 Tugas OOP Dart
+</footer>
+
+
+
+<script>
+// LOADER
+document.addEventListener("DOMContentLoaded", function(){
+  document.getElementById("loader").style.display = "none";
+});
+
+// TYPING EFFECT
+const text="POLIMORFISME DAN ABSTRAKSI";
+let i=0;
+function typing(){
+  if(i<text.length){
+    document.getElementById("typing").innerHTML+=text.charAt(i);
+    i++;
+    setTimeout(typing,50);
+  }
+}
+typing();
+
+// SCROLL REVEAL
+window.addEventListener("scroll",()=>{
+  document.querySelectorAll("section").forEach(sec=>{
+    if(sec.getBoundingClientRect().top < window.innerHeight-100){
+      sec.classList.add("show");
+    }
+  });
+});
+
+
+
+// PARTICLE BACKGROUND
+const canvas=document.getElementById("particles");
+const ctx=canvas.getContext("2d");
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let particles=[];
+for(let i=0;i<80;i++){
+  particles.push({
+    x:Math.random()*canvas.width,
+    y:Math.random()*canvas.height,
+    r:Math.random()*3+1,
+    dx:Math.random()-0.5,
+    dy:Math.random()-0.5
+  });
+}
+
+function animate(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle="#00ff00";
+  particles.forEach(p=>{
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fill();
+    p.x+=p.dx;
+    p.y+=p.dy;
+  });
+  requestAnimationFrame(animate);
+}
+animate();
+
+window.addEventListener("resize", ()=>{
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+});
+
+function bukaApp(id){
+document.getElementById(id).style.display="flex";
+}
+
+function tutupApp(id){
+document.getElementById(id).style.display="none";
+}
+
+window.onclick = function(event) {
+  document.querySelectorAll(".popup").forEach(popup=>{
+    if(event.target == popup){
+      popup.style.display="none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
